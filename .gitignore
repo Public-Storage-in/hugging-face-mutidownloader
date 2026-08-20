@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.venv*/
+dist/
+build/
+state/
+reports/
+*.log
+*.tar.gz
+manifest.json
+.env

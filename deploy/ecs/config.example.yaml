@@ -1,0 +1,24 @@
+repo:
+  repo_id: org/dataset
+  repo_type: dataset
+  revision: main
+  include: ["data/**", "README.md"]
+  exclude: [".gitattributes"]
+
+storage:
+  type: local
+  # This directory must be the same FSX mount path on every ECS node.
+  root: /mnt/hf-dataset
+
+state_db: /data/hf-ray-downloader/state/download.db
+report_dir: /data/hf-ray-downloader/reports
+temp_dir: /data/hf-ray-downloader/tmp
+max_in_flight: 64
+task_cpus: 1.0
+task_memory_bytes: 1073741824
+max_attempts: 5
+base_backoff_seconds: 2.0
+connect_timeout_seconds: 20
+download_timeout_seconds: 600
+verify_sha256: false
+fail_fast: false
